@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://1oafsaj3ci42"]
+
+[ext_resource type="Script" uid="uid://cxtwyr7qwnsfu" path="res://scenes/test/TestMatch.gd" id="1_ip8j4"]
+
+[node name="TestMatch" type="Node2D" unique_id=1220923121]
+script = ExtResource("1_ip8j4")
+
+[node name="FieldBackground" type="ColorRect" parent="." unique_id=1121156435]
+offset_right = 256.0
+offset_bottom = 224.0
+color = Color(0.094, 0.361, 0.114, 1)
+
+[node name="Attacker" type="Node2D" parent="." unique_id=1500706457]
+position = Vector2(50, 112)
+
+[node name="AttackerVisual" type="ColorRect" parent="Attacker" unique_id=1287668985]
+offset_left = -8.0
+offset_top = -16.0
+offset_right = 8.0
+offset_bottom = 16.0
+color = Color(0.141, 0.447, 0.953, 1)
+
+[node name="Defender" type="Node2D" parent="." unique_id=2084291048]
+position = Vector2(200, 112)
+
+[node name="DefenderVisual" type="ColorRect" parent="Defender" unique_id=560592199]
+offset_left = -8.0
+offset_top = -16.0
+offset_right = 8.0
+offset_bottom = 16.0
+color = Color(1, 0.157, 0.204, 1)
+
+[node name="BattleResultLabel" type="Label" parent="." unique_id=1564525263]
+offset_left = 20.0
+offset_top = 40.0
+offset_right = 236.0
+offset_bottom = 100.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ResultLabel" type="Label" parent="." unique_id=1086481331]
+offset_left = 20.0
+offset_top = 180.0
+offset_right = 236.0
+offset_bottom = 210.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MenuPanel" type="Panel" parent="." unique_id=1424483717]
+visible = false
+offset_left = 88.0
+offset_top = 62.0
+offset_right = 168.0
+offset_bottom = 162.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MenuPanel" unique_id=331741000]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 64.0
+offset_bottom = 88.0
+
+[node name="ShotLabel" type="Label" parent="MenuPanel/VBoxContainer" unique_id=1953030232]
+layout_mode = 2
+text = "射  门"
+
+[node name="DribbleLabel" type="Label" parent="MenuPanel/VBoxContainer" unique_id=553252274]
+layout_mode = 2
+text = "过  人"
+
+[node name="CloseLabel" type="Label" parent="MenuPanel/VBoxContainer" unique_id=120139926]
+layout_mode = 2
+text = "取  消"
